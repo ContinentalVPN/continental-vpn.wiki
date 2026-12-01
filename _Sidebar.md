@@ -19,11 +19,17 @@
 - [[iPhone и iPad|VPN для iPhone и iPad — подключение и настройка iOS]]
 - [[Windows 10 и 11|VPN для Windows 10 и 11 — подключение и настройка на ПК]]
 
-### 🛡️ База знаний
+## 📚 База знаний
 
-- [[Белые списки интернета|VPN и белые списки интернета в России — подключение и сетевые ограничения]]
-- [Почему не работает VPN](https://continentalvpn.github.io/continental-vpn/vpn-ne-podklyuchaetsya-rossiya-2026.html)
-- [VPN для мобильного интернета](https://continentalvpn.github.io/continental-vpn/vpn-mobile-internet.html)
+| Раздел | Описание |
+|---|---|
+| [🎁 Бесплатный VPN](Бесплатный-VPN-на-3-дня) | 3 дня доступа за 0 рублей |
+| [[📱 Android|VPN для Android — подключение и настройка]] | Подключение и настройка |
+| [[🍎 iPhone и iPad|VPN для iPhone и iPad — подключение и настройка iOS]] | Настройка VPN на iOS |
+| [[💻 Windows|VPN для Windows 10 и 11 — подключение и настройка на ПК]] | Подключение на компьютере |
+| [📶 Мобильный интернет](https://continentalvpn.github.io/continental-vpn/vpn-mobile-internet.html) | Решение проблем подключения |
+| [[🛡️ Белые списки|VPN и белые списки интернета в России — подключение и сетевые ограничения]] | Особенности сетевых ограничений |
+
 
 ### 🥂 Привилегии клуба
 
