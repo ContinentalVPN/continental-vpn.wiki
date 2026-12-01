@@ -4,20 +4,21 @@
 
 [![VPN](https://img.shields.io/badge/ПОДКЛЮЧИТЬ-VPN-C9A55C?style=for-the-badge)](https://continentalvps.com/)
 
-[![FREE](https://img.shields.io/badge/3_ДНЯ-БЕСПЛАТНО-C9A55C?style=for-the-badge)](https://continentalvpn.github.io/continental-vpn/)
+[![FREE](https://img.shields.io/badge/3_ДНЯ-БЕСПЛАТНО-C9A55C?style=for-the-badge)](Бесплатный-VPN-на-3-дня)
 
 ---
 
 ### 🏛️ Навигация
 
 - [Главная страница](Home)
+- [🎁 Бесплатный VPN на 3 дня](Бесплатный-VPN-на-3-дня)
 - [Официальный сайт](https://continentalvpn.github.io/continental-vpn/)
 - [Подключить VPN](https://continentalvps.com/)
 
-### 📚 Полезные материалы
+### 📚 База знаний
 
 - [Почему не работает VPN](https://continentalvpn.github.io/continental-vpn/vpn-ne-podklyuchaetsya-rossiya-2026.html)
-- [Мобильный интернет](https://continentalvpn.github.io/continental-vpn/vpn-mobile-internet.html)
+- [VPN для мобильного интернета](https://continentalvpn.github.io/continental-vpn/vpn-mobile-internet.html)
 
 ### 💬 Сообщество
 
@@ -26,10 +27,14 @@
 
 ---
 
-**🎁 3 дня бесплатно**
+### 🥂 Привилегии клуба
 
-**🤝 20% от оплат друзей**
+- 3 дня бесплатно.
+- 7 дней для приглашённого друга.
+- 20% от оплат друзей.
 
 ---
 
-*CONTINENTAL VPN © 2026*
+**CONTINENTAL VPN © 2026**
+
+*Premium Access. Digital Freedom.*
