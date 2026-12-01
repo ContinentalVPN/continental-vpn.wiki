@@ -12,20 +12,18 @@
 
 - [Главная страница](Home)
 - [🎁 Бесплатный VPN на 3 дня](Бесплатный-VPN-на-3-дня)
-- [Официальный сайт](https://continentalvpn.github.io/continental-vpn/)
-- [Подключить VPN](https://continentalvps.com/)
 
-### 📚 База знаний
+### 📱 Подключение VPN
 
+- [[Android|VPN для Android — подключение и настройка]]
+- [[iPhone и iPad|VPN для iPhone и iPad — подключение и настройка iOS]]
+- [[Windows 10 и 11|VPN для Windows 10 и 11 — подключение и настройка на ПК]]
+
+### 🛡️ База знаний
+
+- [[Белые списки интернета|VPN и белые списки интернета в России — подключение и сетевые ограничения]]
 - [Почему не работает VPN](https://continentalvpn.github.io/continental-vpn/vpn-ne-podklyuchaetsya-rossiya-2026.html)
 - [VPN для мобильного интернета](https://continentalvpn.github.io/continental-vpn/vpn-mobile-internet.html)
-
-### 💬 Сообщество
-
-- [Обсуждения](https://github.com/ContinentalVPN/continental-vpn/discussions)
-- [Новости и обновления](https://github.com/ContinentalVPN/continental-vpn/releases)
-
----
 
 ### 🥂 Привилегии клуба
 
@@ -33,8 +31,19 @@
 - 7 дней для приглашённого друга.
 - 20% от оплат друзей.
 
+### 🌐 Официальные ресурсы
+
+- [Подключить VPN](https://continentalvps.com/)
+- [Информационный сайт](https://continentalvpn.github.io/continental-vpn/)
+- [Сообщество](https://github.com/ContinentalVPN/continental-vpn/discussions)
+- [Новости и обновления](https://github.com/ContinentalVPN/continental-vpn/releases)
+
 ---
 
 **CONTINENTAL VPN © 2026**
 
-*Premium Access. Digital Freedom.*
+*Premium Access.*
+
+*Digital Freedom.*
+
+*Exclusive Privileges.*
